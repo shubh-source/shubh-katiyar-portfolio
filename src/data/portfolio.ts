@@ -53,9 +53,9 @@ export const PROFILE = {
   coordinates: '28.4744° N  ·  77.5040° E',
   email: 'shubhkatiyar6513@gmail.com',
   bioLead:
-    'Full-stack developer, video editor, designer, and digital marketer based in Greater Noida — turning ideas into high-impact web experiences, visuals, and growth campaigns.',
+    'Founder of HomeDo, full-stack developer, video editor, designer, and digital marketer based in Greater Noida — turning ideas into high-impact web apps, custom CRMs, visuals, and growth campaigns.',
   bioBody:
-    'Currently driving digital marketing and brand presence at Kinshu EdTech Pvt. Ltd. and Kinshu EdTech Immigrations Pvt. Ltd., while shipping custom full-stack web apps, sharp visual designs, and scroll-stopping video edits for freelance clients. I blend engineering precision with creative storytelling.',
+    'Founder & CEO at HomeDo and Digital Marketer at Kinshu EdTech Pvt. Ltd. and Kinshu EdTech Immigrations Pvt. Ltd., while building products like Vlynxly, custom multi-panel CRMs, sharp visual designs, and scroll-stopping video edits. I blend self-taught engineering precision with creative storytelling.',
   stats: [
     { label: 'DISCIPLINES', value: 4, suffix: '+' },
     { label: 'REPOS & BUILDS', value: 15, suffix: '+' },
@@ -217,6 +217,19 @@ export const CAPABILITIES: Capability[] = [
 ];
 
 export const MILESTONES: Milestone[] = [
+  {
+    period: 'PRESENT',
+    code: 'LOG // 04',
+    role: 'Founder & CEO',
+    organization: 'HomeDo',
+    location: 'Greater Noida · India',
+    summary:
+      'Building and leading HomeDo as a self-taught full-stack developer and founder — combining product engineering, design, and growth execution.',
+    highlights: [
+      'Architecting full-stack web experiences and creative digital products (including Vlynxly)',
+      'Driving end-to-end branding, UI/UX design, and digital launch strategy',
+    ],
+  },
   {
     period: 'PRESENT',
     code: 'LOG // 03',
