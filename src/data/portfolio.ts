@@ -65,6 +65,7 @@ export const PROFILE = {
   socials: [
     { label: 'GITHUB', href: 'https://github.com/shubh-source' },
     { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/shubhkatiyar' },
+    { label: 'PEERLIST', href: 'https://peerlist.io/shubhkatiyar' },
     { label: 'EMAIL', href: 'mailto:shubhkatiyar6513@gmail.com' },
   ],
 };
