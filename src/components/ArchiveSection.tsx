@@ -100,6 +100,23 @@ function ProjectCard({
 
       {/* Bottom metrics & CTA */}
       <div className="relative z-10 border-t border-white/8 pt-5">
+        {project.directLinks && project.directLinks.length > 0 && (
+          <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2">
+            {project.directLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.2em] text-[#f2f0ec] underline decoration-white/25 underline-offset-4 transition-colors hover:text-[#ff2e4c] hover:decoration-[#ff2e4c]"
+              >
+                {link.label}
+                <ArrowUpRight className="h-3 w-3" />
+              </a>
+            ))}
+          </div>
+        )}
         <div className="flex flex-wrap gap-2">
           {project.stack.slice(0, 4).map((tech) => (
             <span
@@ -290,9 +307,21 @@ export function ArchiveSection() {
                 )}
 
                 {/* Actions */}
-                {(selected.liveUrl || selected.repoUrl) && (
+                {(selected.liveUrl || selected.repoUrl || selected.directLinks) && (
                 <div className="mt-8 flex flex-wrap gap-3 border-t border-white/10 pt-5">
-                  {selected.liveUrl && (
+                  {selected.directLinks?.map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2.5 border border-[#ff2e4c] bg-[#ff2e4c] px-5 py-3 font-mono text-[10px] tracking-[0.24em] text-white transition-opacity hover:opacity-90"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5" />
+                      <span>{link.label}</span>
+                    </a>
+                  ))}
+                  {selected.liveUrl && !selected.directLinks && (
                   <a
                     href={selected.liveUrl}
                     target="_blank"
