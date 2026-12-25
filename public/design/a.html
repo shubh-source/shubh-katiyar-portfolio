@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>A — Midnight Gold</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;background:#0D0F1A;color:#ECE6D8;font-family:Manrope,sans-serif}
+.page{width:1440px;background:#0D0F1A;position:relative;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:36px 96px}
+.mono{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:#D4A437}
+.links{display:flex;gap:44px;font-size:15px;color:#B9B2A2}
+.btn{display:inline-block;padding:16px 30px;border-radius:999px;font-size:15px;font-weight:600}
+.gold{background:linear-gradient(135deg,#F6E7B0 0%,#D4A437 45%,#9C7424 100%);color:#16120A}
+.ghost{border:1px solid #3A3A48;color:#ECE6D8}
+.hero{display:flex;padding:40px 96px 80px;gap:40px;align-items:center;height:760px}
+.left{width:760px}
+.kicker{font-size:17px;color:#D4A437;margin-bottom:26px}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:168px;line-height:.9;letter-spacing:-3px;color:#F3EDDF}
+h1 em{font-style:italic;color:#D4A437}
+.lead{margin-top:34px;font-size:20px;line-height:1.6;color:#B9B2A2;width:600px}
+.ctas{display:flex;gap:16px;margin-top:40px}
+.right{position:relative;width:520px;height:640px}
+.arch{position:absolute;left:30px;top:20px;width:460px;height:600px;border-radius:230px 230px 24px 24px;background:linear-gradient(180deg,#2A2440 0%,#15131F 100%);border:1px solid #D4A43766}
+.arch2{position:absolute;left:10px;top:0;width:500px;height:640px;border-radius:250px 250px 30px 30px;border:1px solid #D4A43733}
+.photo{position:absolute;left:0;top:110px;width:520px}
+.tag{position:absolute;right:-10px;bottom:70px;background:#0D0F1AEE;border:1px solid #D4A43777;padding:14px 18px;border-radius:14px;font-size:14px;color:#ECE6D8}
+.tag b{display:block;color:#D4A437;font-size:13px;font-weight:600;margin-bottom:3px}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#D4A43788,transparent);margin:0 96px}
+.sec{padding:96px 96px 40px}
+.sechead{display:flex;justify-content:space-between;align-items:end;margin-bottom:44px}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:64px;color:#F3EDDF;line-height:1}
+.muted{color:#8E8878;font-size:16px}
+.feature{display:flex;gap:56px;padding:48px;border-radius:28px;background:linear-gradient(135deg,#1A1828 0%,#121220 100%);border:1px solid #D4A43744}
+.feature .txt{width:560px}
+.feature h3{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:600;color:#D4A437}
+.feature p{margin-top:16px;font-size:18px;line-height:1.65;color:#C6BFAE}
+.facts{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.chip{padding:9px 16px;border-radius:999px;border:1px solid #3A3A48;font-size:14px;color:#C6BFAE}
+.frame{border-radius:18px;overflow:hidden;border:1px solid #D4A43755;background:#15131F}.frame .bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 14px;background:#1C1A2A}.frame .bar i{width:10px;height:10px;border-radius:50%;background:#3A3A48}.frame .bar span{margin-left:12px;font-size:13px;color:#8E8878}.frame img{display:block;width:100%}.live{display:flex;gap:32px}.live .c{flex:1}.live .c h4{font-family:Cormorant Garamond,serif;font-size:34px;color:#F3EDDF;margin-top:22px}.live .c p{color:#B9B2A2;font-size:16px;margin-top:6px}.live .c a{color:#D4A437;font-size:15px}
+.shot{flex:1;border-radius:18px;background:#0D0F1A;border:1px dashed #D4A43766;display:flex;align-items:center;justify-content:center;color:#8E8878;font-size:15px;height:300px}
+.rows{margin-top:56px}
+.row{display:flex;align-items:center;padding:30px 0;border-top:1px solid #262634}
+.row:last-child{border-bottom:1px solid #262634}
+.row .t{width:470px;font-family:'Cormorant Garamond',serif;font-size:36px;color:#F3EDDF}
+.row .d{flex:1;font-size:16px;color:#B9B2A2;line-height:1.5;padding-right:40px}
+.row .s{width:260px;text-align:right;font-size:14px;color:#D4A437}
+.contact{margin:80px 96px 96px;padding:72px;border-radius:32px;background:linear-gradient(135deg,#F6E7B0 0%,#D4A437 50%,#9C7424 100%);display:flex;justify-content:space-between;align-items:center}
+.contact h2{color:#16120A;font-size:76px}
+.contact p{color:#2B2210;font-size:18px;margin-top:12px}
+.dark{background:#0D0F1A;color:#F3EDDF}
+</style></head><body><div class="page">
+<div class="nav"><div class="mono">Shubh Katiyar</div><div class="links"><span>HomeDo</span><span>Work</span><span>About</span><span>Contact</span></div><span class="btn ghost">Let's talk</span></div>
+<div class="hero"><div class="left">
+<div class="kicker">Founder of HomeDo · Full-stack developer · Digital marketer</div>
+<h1>Shubh<br><em>Katiyar</em></h1>
+<p class="lead">I build products end to end and help them grow: HomeDo for rentals in Tier-2 and Tier-3 India, custom CRMs, and the campaigns that bring people in.</p>
+<div class="ctas"><span class="btn gold">Let's talk</span><span class="btn ghost">See my work</span></div>
+</div><div class="right"><div class="arch2"></div><div class="arch"></div><img class="photo" src="cut.png"><div class="tag"><b>Based in</b>Greater Noida, from Sitapur, UP</div></div></div>
+<div class="rule"></div>
+<div class="sec"><div class="sechead"><h2>HomeDo</h2><span class="muted">Founder &amp; CEO since Oct 2025</span></div>
+<div class="feature"><div class="txt"><h3>Finding a room, made simple.</h3><p>Students, working professionals and families find verified rooms, PGs, hostels and rental homes without brokers. I designed and built the whole platform myself.</p><div class="facts"><span class="chip">Built solo, end to end</span><span class="chip">Next.js · Node.js · PostgreSQL</span><span class="chip">Owner subscriptions</span></div></div><div class="shot" style="border-style:solid;flex-direction:column;align-items:flex-start;justify-content:center;padding:44px;gap:6px"><span style="font-family:Cormorant Garamond,serif;font-size:46px;color:#F3EDDF;line-height:1.1">Rooms<br>PGs<br>Hostels<br><em style="color:#D4A437">Rental homes</em></span><span style="margin-top:14px;color:#8E8878">Without brokers, for Tier-2 and Tier-3 India</span></div></div></div>
+<div class="sec"><div class="sechead"><h2>Live for Kinshu Edtech</h2><span class="muted">Built and running</span></div><div class="live">
+<div class="c"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>kinshuedtech.com</span></div><img src="kinshu-site.jpg"></div><h4>Kinshu Edtech website</h4><p>Study-abroad and work-visa site with a free assessment flow.</p><a>Visit kinshuedtech.com ↗</a></div>
+<div class="c"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>crm.kinshuedtech.com</span></div><img src="crm-site.jpg"></div><h4>Kinshu CRM</h4><p>Admin, Marketing and Employee portals on one shared database.</p><a>Open crm.kinshuedtech.com ↗</a></div>
+</div></div>
+<div class="sec"><div class="sechead"><h2>Selected work</h2><span class="muted">5 projects</span></div>
+<div class="rows">
+<div class="row"><div class="t">Kinshu Edtech websites &amp; CRM</div><div class="d">Two official websites and a role-based CRM. Website leads land straight in the CRM.</div><div class="s">React · TypeScript</div></div>
+<div class="row"><div class="t">KinshuCalls</div><div class="d">Android app that syncs executives' work calls into the CRM.</div><div class="s">Android · Supabase</div></div>
+<div class="row"><div class="t">Nexus 3D Portal</div><div class="d">Interactive 3D web portal and motion experiment.</div><div class="s">JavaScript · 3D</div></div>
+<div class="row"><div class="t">Guardian Pulse</div><div class="d">Real-time status interface with clean visual alerts.</div><div class="s">JavaScript</div></div>
+</div></div>
+<div class="contact"><div><h2>Have a project in mind?</h2><p>shubhkatiyar6513@gmail.com</p></div><span class="btn dark">Email me</span></div>
+</div></body></html>
