@@ -20,6 +20,8 @@ export interface Project {
   metrics: { label: string; value: string }[];
   liveUrl?: string;
   repoUrl?: string;
+  /** Direct links shown on the card and in the case study, e.g. a live product. */
+  directLinks?: { label: string; href: string }[];
   accent: string;
 }
 
@@ -128,8 +130,12 @@ export const PROJECTS: Project[] = [
       { label: 'GOOGLE RATING', value: '4.8 ★' },
       { label: 'INTERACTIONS', value: '243+' },
     ],
-    liveUrl: 'https://github.com/shubh-source/kinshu-edtech-profile',
+    liveUrl: 'https://kinshuedtech.com',
     repoUrl: 'https://github.com/shubh-source/kinshu-edtech-profile',
+    directLinks: [
+      { label: 'KINSHUEDTECH.COM', href: 'https://kinshuedtech.com' },
+      { label: 'CRM.KINSHUEDTECH.COM', href: 'https://crm.kinshuedtech.com' },
+    ],
     accent: '#ff2e4c',
   },
   {
