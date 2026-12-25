@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Volume2, VolumeX, Menu, X } from 'lucide-react';
+import { Volume2, VolumeX, Menu, X, Mail } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 import { noirAudio } from '../utils/audio';
 
 const NAV_LINKS = [
+  { label: 'HOMEDO', href: '#homedo' },
   { label: 'DOSSIER', href: '#dossier' },
   { label: 'ARCHIVE', href: '#archive' },
   { label: 'PROTOCOL', href: '#protocol' },
@@ -91,6 +92,14 @@ export function Header() {
 
           {/* Controls */}
           <div className="flex items-center gap-3">
+            <a
+              href={`mailto:${PROFILE.email}?subject=${encodeURIComponent("Let's talk")}`}
+              onClick={() => noirAudio.tick(620)}
+              className="flex h-9 items-center gap-2 border border-[#ff2e4c] bg-[#ff2e4c] px-3 font-mono text-[10px] tracking-[0.22em] text-white transition-all hover:bg-[#ff2e4c]/90 hover:shadow-[0_0_24px_rgba(255,46,76,0.4)]"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">LET&apos;S TALK</span>
+            </a>
             <button
               type="button"
               onClick={handleToggleAudio}

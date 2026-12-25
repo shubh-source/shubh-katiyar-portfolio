@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from 'react';
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from 'framer-motion';
-import { ArrowDownRight, Radio } from 'lucide-react';
+import { ArrowDownRight, Mail, Radio } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 import { CipherText } from './CipherText';
 import { noirAudio } from '../utils/audio';
@@ -127,20 +127,21 @@ export function Hero({ ready }: HeroProps) {
             className="mt-9 flex flex-wrap items-center gap-4"
           >
             <a
-              href="#archive"
+              href={`mailto:${PROFILE.email}?subject=${encodeURIComponent("Let's talk")}`}
               onClick={() => noirAudio.tick(480)}
               className="group relative inline-flex items-center gap-3 overflow-hidden border border-[#ff2e4c] bg-[#ff2e4c] px-7 py-4 font-mono text-[11px] font-medium tracking-[0.26em] text-white transition-all duration-300 hover:bg-[#ff2e4c]/90 hover:shadow-[0_0_32px_rgba(255,46,76,0.45)]"
             >
-              <span>ENTER THE ARCHIVE</span>
-              <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+              <Mail className="h-4 w-4" />
+              <span>LET&apos;S TALK</span>
             </a>
 
             <a
-              href="#contact"
+              href="#archive"
               onClick={() => noirAudio.tick(620)}
-              className="inline-flex items-center gap-3 border border-white/18 bg-white/[0.03] px-7 py-4 font-mono text-[11px] tracking-[0.26em] text-[#f2f0ec] backdrop-blur-md transition-all duration-300 hover:border-white/50 hover:bg-white/[0.08]"
+              className="group inline-flex items-center gap-3 border border-white/18 bg-white/[0.03] px-7 py-4 font-mono text-[11px] tracking-[0.26em] text-[#f2f0ec] backdrop-blur-md transition-all duration-300 hover:border-white/50 hover:bg-white/[0.08]"
             >
-              <span>INITIATE BRIEFING</span>
+              <span>SEE MY WORK</span>
+              <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </a>
           </motion.div>
         </div>

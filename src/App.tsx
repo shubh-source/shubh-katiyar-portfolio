@@ -5,6 +5,7 @@ import { CustomCursor } from './components/CustomCursor';
 import { Preloader } from './components/Preloader';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { HomeDoSection } from './components/HomeDoSection';
 import { DossierSection } from './components/DossierSection';
 import { ArchiveSection } from './components/ArchiveSection';
 import { ProtocolSection } from './components/ProtocolSection';
@@ -54,6 +55,7 @@ export default function App() {
       <Header />
       <main>
         <Hero ready={ready} />
+        <HomeDoSection />
         <DossierSection />
         <ArchiveSection />
         <ProtocolSection />
