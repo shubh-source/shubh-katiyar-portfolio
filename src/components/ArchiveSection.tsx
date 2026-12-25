@@ -79,9 +79,23 @@ function ProjectCard({
         <p className="mt-2 font-serif text-lg italic text-[#b0b0bc]">
           {project.subtitle}
         </p>
-        <p className="mt-4 text-sm leading-relaxed text-[#8a8a96]">
-          {project.summary}
-        </p>
+        <dl className="mt-5 space-y-3 text-sm leading-relaxed">
+          {[
+            { label: 'PROBLEM', text: project.problem },
+            { label: 'BUILT', text: project.built },
+            ...(project.result ? [{ label: 'RESULT', text: project.result }] : []),
+          ].map((row) => (
+            <div key={row.label} className="grid grid-cols-[4.75rem_1fr] gap-3">
+              <dt
+                className="pt-0.5 font-mono text-[9px] tracking-[0.24em]"
+                style={{ color: row.label === 'RESULT' ? project.accent : '#8a8a96' }}
+              >
+                {row.label}
+              </dt>
+              <dd className={row.label === 'RESULT' ? 'text-[#d8d8e0]' : 'text-[#9a9aa6]'}>{row.text}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
 
       {/* Bottom metrics & CTA */}
@@ -238,7 +252,7 @@ export function ArchiveSection() {
                 {/* Brief */}
                 <div className="mt-7">
                   <h4 className="font-mono text-[10px] tracking-[0.28em] text-[#8a8a96]">
-                    MISSION BRIEF
+                    THE PROBLEM
                   </h4>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#d0d0da] sm:text-base">
                     {selected.brief}
@@ -248,7 +262,7 @@ export function ArchiveSection() {
                 {/* Architecture */}
                 <div className="mt-7">
                   <h4 className="font-mono text-[10px] tracking-[0.28em] text-[#8a8a96]">
-                    SYSTEM ARCHITECTURE
+                    WHAT I BUILT
                   </h4>
                   <ul className="mt-3 space-y-2.5">
                     {selected.architecture.map((line, i) => (
@@ -263,8 +277,22 @@ export function ArchiveSection() {
                   </ul>
                 </div>
 
+                {/* Result */}
+                {selected.result && (
+                  <div className="mt-7 border-l-2 pl-4" style={{ borderColor: selected.accent }}>
+                    <h4 className="font-mono text-[10px] tracking-[0.28em] text-[#8a8a96]">
+                      RESULT
+                    </h4>
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#f2f0ec] sm:text-base">
+                      {selected.result}
+                    </p>
+                  </div>
+                )}
+
                 {/* Actions */}
+                {(selected.liveUrl || selected.repoUrl) && (
                 <div className="mt-8 flex flex-wrap gap-3 border-t border-white/10 pt-5">
+                  {selected.liveUrl && (
                   <a
                     href={selected.liveUrl}
                     target="_blank"
@@ -274,6 +302,8 @@ export function ArchiveSection() {
                     <ExternalLink className="h-3.5 w-3.5" />
                     <span>LIVE DEPLOYMENT</span>
                   </a>
+                  )}
+                  {selected.repoUrl && (
                   <a
                     href={selected.repoUrl}
                     target="_blank"
@@ -283,7 +313,9 @@ export function ArchiveSection() {
                     <Github className="h-3.5 w-3.5" />
                     <span>SOURCE REPO</span>
                   </a>
+                  )}
                 </div>
+                )}
               </motion.div>
             </motion.div>
           )}

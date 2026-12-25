@@ -28,10 +28,15 @@ export function ContactSection() {
     noirAudio.tick(520);
     setStatus('encrypting');
 
+    // No form backend yet: open the visitor's email app with the message filled in.
+    const subject = `Portfolio enquiry from ${name.trim()}`;
+    const body = `${message.trim()}\n\n— ${name.trim()} (${email.trim()})`;
+    window.location.href = `mailto:${PROFILE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
     setTimeout(() => {
       setStatus('sent');
       noirAudio.tick(880);
-    }, 1100);
+    }, 600);
   };
 
   return (
@@ -103,16 +108,16 @@ export function ContactSection() {
                     <ShieldCheck className="h-7 w-7" />
                   </div>
                   <div className="font-mono text-[11px] tracking-[0.3em] text-[#6ee7f7]">
-                    TRANSMISSION CONFIRMED
+                    EMAIL DRAFT OPENED
                   </div>
                   <h3 className="mt-3 font-display text-2xl font-bold text-[#f2f0ec]">
-                    Signal Received, {name.split(' ')[0]}.
+                    Almost there, {name.split(' ')[0]}.
                   </h3>
                   <p className="mt-3 max-w-md text-sm text-[#9e9eac]">
-                    This is a demo portfolio dispatch UI. Connect your preferred
-                    email API or Formspree endpoint in{' '}
-                    <code className="text-[#f2f0ec]">ContactSection.tsx</code> to
-                    receive live submissions.
+                    Your message is ready in your email app. Press send there and
+                    it reaches me at{' '}
+                    <span className="text-[#f2f0ec]">{PROFILE.email}</span>. If
+                    nothing opened, write to that address directly.
                   </p>
                   <button
                     type="button"
@@ -180,11 +185,11 @@ export function ContactSection() {
                     {status === 'encrypting' ? (
                       <>
                         <span className="h-2 w-2 animate-ping rounded-full bg-white" />
-                        <span>ENCRYPTING PAYLOAD...</span>
+                        <span>OPENING EMAIL...</span>
                       </>
                     ) : (
                       <>
-                        <span>TRANSMIT SIGNAL</span>
+                        <span>SEND VIA EMAIL</span>
                         <Send className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                       </>
                     )}
